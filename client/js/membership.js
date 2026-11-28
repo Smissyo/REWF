@@ -352,7 +352,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const API_BASE = (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
         ? 'http://localhost:3000'
-        : 'https://YOUR-RENDER-BACKEND-URL.onrender.com';
+        : 'https://rewf-mj7n.onrender.com';
 
       fetch(`${API_BASE}/api/memberships`, {
         method: 'POST',
@@ -419,7 +419,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const API_BASE = (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
         ? 'http://localhost:3000'
-        : 'https://YOUR-RENDER-BACKEND-URL.onrender.com';
+        : 'https://rewf-mj7n.onrender.com';
       const txnId = 'MBR-TXN-' + Date.now();
       const updatePromise = activeMembershipId
         ? fetch(`${API_BASE}/api/memberships/${activeMembershipId}`, {

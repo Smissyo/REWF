@@ -344,7 +344,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const API_BASE = (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
         ? 'http://localhost:3000'
-        : 'https://YOUR-RENDER-BACKEND-URL.onrender.com';
+        : 'https://rewf-mj7n.onrender.com';
 
       fetch(`${API_BASE}/api/monetary-donations`, {
         method: 'POST',
@@ -425,7 +425,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const API_BASE = (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
         ? 'http://localhost:3000'
-        : 'https://YOUR-RENDER-BACKEND-URL.onrender.com';
+        : 'https://rewf-mj7n.onrender.com';
       const txnId = 'TXN-' + Date.now();
       const completePromise = activeDonationId
         ? fetch(`${API_BASE}/api/monetary-donations/${activeDonationId}`, {
