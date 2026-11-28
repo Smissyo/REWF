@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280">
+  <defs>
+    <linearGradient id="bgGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2AB00"/>
+      <stop offset="100%" stop-color="#4C2500"/>
+    </linearGradient>
+    <linearGradient id="kurtaGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F9E7AA"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="skinGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ECC6A0"/>
+      <stop offset="100%" stop-color="#D7A97E"/>
+    </linearGradient>
+  </defs>
+  <!-- Background Circle -->
+  <rect width="280" height="280" rx="140" fill="url(#bgGrad3)"/>
+  <circle cx="140" cy="140" r="134" fill="none" stroke="#FFFFFF" stroke-width="4" opacity="0.6"/>
+  <!-- Nehru Jacket / Vest -->
+  <path d="M50 280 C52 205, 95 190, 140 190 C185 190, 228 205, 230 280 Z" fill="#4C2500"/>
+  <!-- Kurta V-Neck -->
+  <path d="M115 190 L140 240 L165 190 Z" fill="url(#kurtaGrad3)"/>
+  <line x1="140" y1="190" x2="140" y2="280" stroke="#CD7000" stroke-width="2"/>
+  <!-- Pocket Square Accent -->
+  <rect x="95" y="235" width="22" height="6" rx="2" fill="#F2AB00"/>
+  <!-- Neck -->
+  <rect x="126" y="160" width="28" height="35" rx="6" fill="url(#skinGrad3)"/>
+  <!-- Head -->
+  <ellipse cx="140" cy="130" rx="42" ry="50" fill="url(#skinGrad3)"/>
+  <!-- Hair (Side-parted, neat) -->
+  <path d="M96 122 C95 86, 118 72, 140 72 C168 72, 184 86, 184 122 C178 98, 162 88, 140 88 C116 88, 104 100, 96 122 Z" fill="#1F0E02"/>
+  <!-- Mustache / Friendly smile -->
+  <path d="M126 148 Q140 152 154 148 Q140 156 126 148 Z" fill="#2E1705"/>
+  <path d="M132 159 Q140 165 148 159" fill="none" stroke="#9E6534" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
+

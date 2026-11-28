@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280">
+  <defs>
+    <linearGradient id="bgGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F9E7AA"/>
+      <stop offset="100%" stop-color="#CD7000"/>
+    </linearGradient>
+    <linearGradient id="blazerGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CD7000"/>
+      <stop offset="100%" stop-color="#4C2500"/>
+    </linearGradient>
+    <linearGradient id="skinGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8D7B8"/>
+      <stop offset="100%" stop-color="#E5BA91"/>
+    </linearGradient>
+  </defs>
+  <!-- Background Circle -->
+  <rect width="280" height="280" rx="140" fill="url(#bgGrad2)"/>
+  <circle cx="140" cy="140" r="134" fill="none" stroke="#FFFFFF" stroke-width="4" opacity="0.6"/>
+  <!-- Top / Saree or Blazer -->
+  <path d="M52 280 C55 210, 95 195, 140 195 C185 195, 225 210, 228 280 Z" fill="url(#blazerGrad2)"/>
+  <!-- Inner Blouse / Scarf -->
+  <path d="M120 195 L140 230 L160 195 Z" fill="#F9E7AA"/>
+  <!-- Saree Drape Accent -->
+  <path d="M75 280 Q110 215 140 195 Q155 235 170 280 Z" fill="#F2AB00" opacity="0.9"/>
+  <!-- Neck -->
+  <rect x="127" y="162" width="26" height="34" rx="6" fill="url(#skinGrad2)"/>
+  <!-- Head -->
+  <ellipse cx="140" cy="132" rx="40" ry="48" fill="url(#skinGrad2)"/>
+  <!-- Hair (Longer / tied back) -->
+  <path d="M92 140 C90 85, 115 72, 140 72 C165 72, 190 85, 188 140 C175 145, 172 110, 168 102 C158 92, 122 92, 112 102 C108 110, 105 145, 92 140 Z" fill="#241202"/>
+  <!-- Bindi -->
+  <circle cx="140" cy="116" r="3.2" fill="#CD7000"/>
+  <!-- Earrings -->
+  <circle cx="98" cy="142" r="5" fill="#F2AB00"/>
+  <circle cx="182" cy="142" r="5" fill="#F2AB00"/>
+  <!-- Eyes -->
+  <ellipse cx="125" cy="128" rx="4.5" ry="3" fill="#2A1500"/>
+  <ellipse cx="155" cy="128" rx="4.5" ry="3" fill="#2A1500"/>
+  <!-- Smile -->
+  <path d="M129 154 Q140 163 151 154" fill="none" stroke="#A85825" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
+
