@@ -350,7 +350,11 @@ document.addEventListener('DOMContentLoaded', () => {
       const random4Digits = Math.floor(1000 + Math.random() * 9000);
       const generatedMemberId = `TEARS-MBR-2026-${random4Digits}`;
 
-      fetch('http://localhost:3000/api/memberships', {
+      const API_BASE = (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
+        ? 'http://localhost:3000'
+        : 'https://YOUR-RENDER-BACKEND-URL.onrender.com';
+
+      fetch(`${API_BASE}/api/memberships`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -413,9 +417,12 @@ document.addEventListener('DOMContentLoaded', () => {
       finalizeMbrBtn.innerHTML = '<span>Processing Secure Payment...</span>';
       finalizeMbrBtn.disabled = true;
 
+      const API_BASE = (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
+        ? 'http://localhost:3000'
+        : 'https://YOUR-RENDER-BACKEND-URL.onrender.com';
       const txnId = 'MBR-TXN-' + Date.now();
       const updatePromise = activeMembershipId
-        ? fetch(`http://localhost:3000/api/memberships/${activeMembershipId}`, {
+        ? fetch(`${API_BASE}/api/memberships/${activeMembershipId}`, {
             method: 'PUT',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({

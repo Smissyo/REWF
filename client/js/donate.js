@@ -342,7 +342,11 @@ document.addEventListener('DOMContentLoaded', () => {
         submitBtn.textContent = 'Saving…';
       }
 
-      fetch('http://localhost:3000/api/monetary-donations', {
+      const API_BASE = (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
+        ? 'http://localhost:3000'
+        : 'https://YOUR-RENDER-BACKEND-URL.onrender.com';
+
+      fetch(`${API_BASE}/api/monetary-donations`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -419,9 +423,12 @@ document.addEventListener('DOMContentLoaded', () => {
       finalizeGatewayBtn.style.background = '#2E7D32';
       finalizeGatewayBtn.disabled = true;
 
+      const API_BASE = (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
+        ? 'http://localhost:3000'
+        : 'https://YOUR-RENDER-BACKEND-URL.onrender.com';
       const txnId = 'TXN-' + Date.now();
       const completePromise = activeDonationId
-        ? fetch(`http://localhost:3000/api/monetary-donations/${activeDonationId}`, {
+        ? fetch(`${API_BASE}/api/monetary-donations/${activeDonationId}`, {
             method: 'PUT',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ payment_status: 'completed', transaction_id: txnId }),

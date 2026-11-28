@@ -42,7 +42,10 @@ app.use(express.json());
 
 // ─── PostgreSQL Connection & Schema Init ──────────────────────────────────────
 const POSTGRES_URI = process.env.POSTGRES_URI || process.env.DATABASE_URL || '';
-const pool = new Pool({ connectionString: POSTGRES_URI });
+const pool = new Pool({
+  connectionString: POSTGRES_URI,
+  ssl: process.env.NODE_ENV === 'production' ? { rejectUnauthorized: false } : false
+});
 let dbConnected = false;
 
 pool.on('error', (err) => {
